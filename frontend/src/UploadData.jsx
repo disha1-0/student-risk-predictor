@@ -161,10 +161,10 @@ function UploadData() {
         </button>
 
         {uploadMessage && (
-  <p className={`upload-message ${uploadStatus}`}>
-    {uploadMessage}
-  </p>
-)}
+          <p className={`upload-message ${uploadStatus}`}>
+            {uploadMessage}
+          </p>
+        )}
       </section>
 
       {/* Uploaded Files */}

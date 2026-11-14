@@ -57,7 +57,7 @@ function Predict() {
     }
 
     try {
-      const response = await fetch('https://student-risk-predictor-083y.onrender.com/predict', {
+const response = await fetch('https://student-risk-predictor-083y.onrender.com/predict', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'

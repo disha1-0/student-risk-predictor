@@ -1218,3 +1218,31 @@ body {
     padding: 20px;
   }
 }
+
+/* Fix mobile text visibility */
+
+.card h2 {
+  color: #263b5e !important;
+}
+
+.student-form input,
+.student-form select {
+  color: #263248 !important;
+  background: #f9faff !important;
+  -webkit-text-fill-color: #263248 !important;
+}
+
+.student-form input::placeholder {
+  color: #8993a5 !important;
+  opacity: 1;
+}
+
+.student-form label {
+  color: #44536b !important;
+}
+
+input,
+select,
+textarea {
+  color-scheme: light;
+}
