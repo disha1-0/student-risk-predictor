@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (macro),Recall (macro),F1 (macro),High-risk Recall,ROC-AUC (OvR)
+Logistic Regression,0.83,0.801,0.835,0.815,0.941,0.96
+Decision Tree,0.78,0.779,0.793,0.778,0.824,0.891
+Random Forest,0.83,0.8,0.83,0.812,0.902,0.957
+XGBoost,0.847,0.818,0.825,0.821,0.863,0.958

@@ -1,0 +1,28 @@
+{
+  "best_model": "Logistic Regression",
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "numeric_features": [
+    "semester",
+    "attendance_pct",
+    "internal_marks",
+    "lab_score",
+    "assignment_delay_rate",
+    "study_hours_per_week",
+    "prior_gpa"
+  ],
+  "categorical_features": [
+    "department"
+  ],
+  "metrics": {
+    "Accuracy": 0.83,
+    "Precision (macro)": 0.801,
+    "Recall (macro)": 0.835,
+    "F1 (macro)": 0.815,
+    "High-risk Recall": 0.941,
+    "ROC-AUC (OvR)": 0.96
+  }
+}

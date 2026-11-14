@@ -1,0 +1,4 @@
+name,department,semester,attendance_pct,internal_marks,lab_score,assignment_delay_rate,study_hours_per_week,prior_gpa
+Aarav,Computer Science,2,85,78,80,10,20,7.5
+Priya,Information Technology,3,65,55,60,30,12,6.2
+Rahul,Computer Science,1,92,88,90,5,25,8.5

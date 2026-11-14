@@ -1,0 +1,28 @@
+{
+  "best_model": "XGBoost",
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "numeric_features": [
+    "semester",
+    "attendance_pct",
+    "internal_marks",
+    "lab_score",
+    "assignment_delay_rate",
+    "study_hours_per_week",
+    "prior_gpa"
+  ],
+  "categorical_features": [
+    "department"
+  ],
+  "metrics": {
+    "Accuracy": 0.847,
+    "Precision (macro)": 0.818,
+    "Recall (macro)": 0.825,
+    "F1 (macro)": 0.821,
+    "High-risk Recall": 0.863,
+    "ROC-AUC (OvR)": 0.958
+  }
+}
