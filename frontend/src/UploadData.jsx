@@ -37,7 +37,7 @@ function UploadData() {
   // Fetch uploaded files
   const fetchUploadedFiles = async () => {
     try {
-      const response = await fetch('http://https://student-risk-predictor-083y.onrender.com/uploaded-files')
+      const response = await fetch('https://student-risk-predictor-083y.onrender.com/uploaded-files')
 
       if (!response.ok) {
         throw new Error('Unable to fetch uploaded files')
@@ -68,7 +68,7 @@ function UploadData() {
     formData.append('file', csvFile)
 
     try {
-      const response = await fetch('http://https://student-risk-predictor-083y.onrender.com/upload-csv', {
+      const response = await fetch('https://student-risk-predictor-083y.onrender.com/upload-csv', {
         method: 'POST',
         body: formData
       })
@@ -115,7 +115,7 @@ function UploadData() {
   // Download previously uploaded file
   const downloadUploadedFile = (fileId) => {
     window.open(
-      `http://https://student-risk-predictor-083y.onrender.com/uploaded-files/${fileId}/download`,
+      `https://student-risk-predictor-083y.onrender.com/uploaded-files/${fileId}/download`,
       '_blank'
     )
   }

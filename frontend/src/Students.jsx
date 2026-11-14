@@ -34,7 +34,7 @@ function Students() {
   // Fetch students
   const fetchStudents = async () => {
     try {
-      const response = await fetch('http://https://student-risk-predictor-083y.onrender.com/students')
+      const response = await fetch('https://student-risk-predictor-083y.onrender.com/students')
 
       if (!response.ok) {
         throw new Error('Could not load students')
@@ -66,7 +66,7 @@ function Students() {
       setDeletingStudent(studentId)
 
       const response = await fetch(
-        `http://https://student-risk-predictor-083y.onrender.com/students/${studentId}`,
+        `https://student-risk-predictor-083y.onrender.com/students/${studentId}`,
         {
           method: 'DELETE'
         }
@@ -112,7 +112,7 @@ function Students() {
     e.preventDefault()
 
     try {
-      const response = await fetch('http://https://student-risk-predictor-083y.onrender.com/students', {
+      const response = await fetch('https://student-risk-predictor-083y.onrender.com/students', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
@@ -151,7 +151,7 @@ function Students() {
 
     try {
       const response = await fetch(
-        `http://https://student-risk-predictor-083y.onrender.com/students/${studentId}/recommendations`
+        `https://student-risk-predictor-083y.onrender.com/students/${studentId}/recommendations`
       )
 
       const data = await response.json()
@@ -238,7 +238,7 @@ function Students() {
       }
 
       const response = await fetch(
-        `http://https://student-risk-predictor-083y.onrender.com/students/${selectedStudent.id}`,
+        `https://student-risk-predictor-083y.onrender.com/students/${selectedStudent.id}`,
         {
           method: 'PUT',
           headers: {

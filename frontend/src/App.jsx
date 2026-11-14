@@ -16,7 +16,7 @@ function App() {
   // Fetch students from database
   const fetchStudents = async () => {
     try {
-      const response = await fetch('http://https://student-risk-predictor-083y.onrender.com/students')
+      const response = await fetch('https://student-risk-predictor-083y.onrender.com/students')
       const data = await response.json()
       setStudents(data)
     } catch (error) {
@@ -73,7 +73,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://https://student-risk-predictor-083y.onrender.com/students/${studentId}/recommendations`
+        `https://student-risk-predictor-083y.onrender.com/students/${studentId}/recommendations`
       )
 
       const data = await response.json()
@@ -438,7 +438,7 @@ function App() {
                             onChange={async (e) => {
 
                               const response = await fetch(
-                                `http://https://student-risk-predictor-083y.onrender.com/students/${student.id}/intervention-status`,
+                                `https://student-risk-predictor-083y.onrender.com/students/${student.id}/intervention-status`,
                                 {
                                   method: 'PUT',
                                   headers: {
